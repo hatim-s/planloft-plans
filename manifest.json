@@ -216,6 +216,15 @@
       "kind": "plan",
       "createdAt": "2026-11-28T10:47:24.887Z",
       "expiresAt": "2026-12-28T10:47:24.887Z"
+    },
+    {
+      "id": "18eQSVE7v2",
+      "project": "github.com/unify-apps/www",
+      "slug": "factory-work-quality-november",
+      "title": "What can you hand to AI Factory?",
+      "kind": "plan",
+      "createdAt": "2026-11-28T21:15:45.095Z",
+      "expiresAt": "2026-12-28T21:15:45.095Z"
     }
   ]
 }
