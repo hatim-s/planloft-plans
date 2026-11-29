@@ -11,15 +11,6 @@
       "expiresAt": "2026-12-27T12:39:34.871Z"
     },
     {
-      "id": "PRkYDCRM8Y",
-      "project": "path-69d373",
-      "slug": "powerbi-support",
-      "title": "PowerBI Support: implementation plan",
-      "kind": "plan",
-      "createdAt": "2026-10-29T21:14:19.245Z",
-      "expiresAt": "2026-11-29T11:00:40.080Z"
-    },
-    {
       "id": "tjEd8mt4kT",
       "project": "github.com/unify-apps/www",
       "slug": "runtime-connections-solution-architecture",
