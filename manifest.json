@@ -11,15 +11,6 @@
       "expiresAt": "2026-12-27T12:39:34.871Z"
     },
     {
-      "id": "tjEd8mt4kT",
-      "project": "github.com/unify-apps/www",
-      "slug": "runtime-connections-solution-architecture",
-      "title": "Personal connections for solutions: implementation plan",
-      "kind": "plan",
-      "createdAt": "2026-10-30T11:41:32.527Z",
-      "expiresAt": "2026-11-29T20:18:51.611Z"
-    },
-    {
       "id": "F4J7UIJmvB",
       "project": "github.com/unify-apps/www",
       "slug": "workflow-best-practice-warnings",
