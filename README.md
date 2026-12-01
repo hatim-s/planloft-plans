@@ -21,7 +21,6 @@ planloft plan/doc deploys
 | [How Copilot client tools work](https://hatims-planloft.vercel.app/copilot-client-tools-architecture/) | github.com/unify-apps/www | plan | 2026-12-28 |
 | [Power BI migration wrap-up](https://hatims-planloft.vercel.app/powerbi-migration-wrap-up/) | github.com/unify-apps/www | plan | 2026-12-02 |
 | [Salesforce C360 embedding plan](https://hatims-planloft.vercel.app/salesforce-c360-collaborative/) | github.com/unify-apps/www | plan | 2026-12-24 |
-| [Saved, with room to improve](https://hatims-planloft.vercel.app/workflow-best-practice-warnings/) | github.com/unify-apps/www | plan | 2026-12-01 |
 | [What can you hand to AI Factory?](https://hatims-planloft.vercel.app/factory-work-quality-november/) | github.com/unify-apps/www | plan | 2026-12-28 |
 | [Workflow Agent benchmark: sandbox vs legacy](https://hatims-planloft.vercel.app/orbit-workflow-sandbox-benchmark/) | github.com/unify-apps/www | plan | 2026-12-25 |
 | [Workflow Agent delivery in AI Factory](https://hatims-planloft.vercel.app/workflow-agent-factory-adoption-2026-11-23/) | github.com/unify-apps/www | plan | 2026-12-24 |
