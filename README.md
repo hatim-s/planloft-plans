@@ -19,7 +19,6 @@ planloft plan/doc deploys
 | [Genesys IT call prep](https://hatims-planloft.vercel.app/genesys-it-call-prep/) | github.com/unify-apps/www | plan | 2026-12-12 |
 | [How AI Solutions Builder enforces spec-driven development](https://hatims-planloft.vercel.app/ai-solutions-spec-driven-development/) | github.com/unify-apps/www | plan | 2026-12-23 |
 | [How Copilot client tools work](https://hatims-planloft.vercel.app/copilot-client-tools-architecture/) | github.com/unify-apps/www | plan | 2026-12-28 |
-| [Power BI migration wrap-up](https://hatims-planloft.vercel.app/powerbi-migration-wrap-up/) | github.com/unify-apps/www | plan | 2026-12-02 |
 | [Salesforce C360 embedding plan](https://hatims-planloft.vercel.app/salesforce-c360-collaborative/) | github.com/unify-apps/www | plan | 2026-12-24 |
 | [What can you hand to AI Factory?](https://hatims-planloft.vercel.app/factory-work-quality-november/) | github.com/unify-apps/www | plan | 2026-12-28 |
 | [Workflow Agent benchmark: sandbox vs legacy](https://hatims-planloft.vercel.app/orbit-workflow-sandbox-benchmark/) | github.com/unify-apps/www | plan | 2026-12-25 |

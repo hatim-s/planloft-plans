@@ -11,15 +11,6 @@
       "expiresAt": "2026-12-27T12:39:34.871Z"
     },
     {
-      "id": "OzPzthgPL8",
-      "project": "github.com/unify-apps/www",
-      "slug": "powerbi-migration-wrap-up",
-      "title": "Power BI migration wrap-up",
-      "kind": "plan",
-      "createdAt": "2026-11-02T05:18:08.040Z",
-      "expiresAt": "2026-12-02T07:59:00.983Z"
-    },
-    {
       "id": "mQkTRQA8QU",
       "project": "path-f10be8",
       "slug": "theo-cli-proxy-setup",
