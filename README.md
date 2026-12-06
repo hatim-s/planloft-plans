@@ -26,5 +26,4 @@ planloft plan/doc deploys
 | [uac v2: agent eval](https://hatims-planloft.vercel.app/uac-v2-eval/) | github.com/unify-apps/www | report | 2026-12-13 |
 | [uac v2: the compiler](https://hatims-planloft.vercel.app/uac-v2-compiler/) | github.com/unify-apps/www | report | 2026-12-17 |
 | [Solution latency: trace e\_6aba558c29ecab2b07100705](https://hatims-planloft.vercel.app/solution-latency-e-6aba558c5/) | path-71ea78 | report | 2026-12-27 |
-| [Theo CLI proxy setup guide](https://hatims-planloft.vercel.app/theo-cli-proxy-setup/) | path-f10be8 | plan | 2026-12-05 |
 <!-- planloft:active-plans:end -->
