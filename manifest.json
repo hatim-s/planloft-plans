@@ -180,6 +180,15 @@
       "kind": "plan",
       "createdAt": "2026-11-28T21:15:45.095Z",
       "expiresAt": "2026-12-28T21:39:44.476Z"
+    },
+    {
+      "id": "fRinnnuY8J",
+      "project": "github.com/unify-apps/www",
+      "slug": "test-studio-migration-closeout",
+      "title": "Test Studio migration closeout",
+      "kind": "plan",
+      "createdAt": "2026-12-08T18:32:46.875Z",
+      "expiresAt": "2027-01-07T18:32:46.875Z"
     }
   ]
 }

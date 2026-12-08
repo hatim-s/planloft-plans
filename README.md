@@ -20,6 +20,7 @@ planloft plan/doc deploys
 | [How AI Solutions Builder enforces spec-driven development](https://hatims-planloft.vercel.app/ai-solutions-spec-driven-development/) | github.com/unify-apps/www | plan | 2026-12-23 |
 | [How Copilot client tools work](https://hatims-planloft.vercel.app/copilot-client-tools-architecture/) | github.com/unify-apps/www | plan | 2026-12-28 |
 | [Salesforce C360 embedding plan](https://hatims-planloft.vercel.app/salesforce-c360-collaborative/) | github.com/unify-apps/www | plan | 2026-12-24 |
+| [Test Studio migration closeout](https://hatims-planloft.vercel.app/test-studio-migration-closeout/) | github.com/unify-apps/www | plan | 2027-01-07 |
 | [What can you hand to AI Factory?](https://hatims-planloft.vercel.app/factory-work-quality-november/) | github.com/unify-apps/www | plan | 2026-12-28 |
 | [Workflow Agent benchmark: sandbox vs legacy](https://hatims-planloft.vercel.app/orbit-workflow-sandbox-benchmark/) | github.com/unify-apps/www | plan | 2026-12-25 |
 | [Workflow Agent delivery in AI Factory](https://hatims-planloft.vercel.app/workflow-agent-factory-adoption-2026-11-23/) | github.com/unify-apps/www | plan | 2026-12-24 |
