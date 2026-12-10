@@ -189,6 +189,15 @@
       "kind": "plan",
       "createdAt": "2026-12-08T18:32:46.875Z",
       "expiresAt": "2027-01-07T18:34:15.563Z"
+    },
+    {
+      "id": "9l3O9FPghg",
+      "project": "github.com/unify-apps/www",
+      "slug": "ai-factory-consolidated-findings",
+      "title": "AI Factory Adoption Blockers & Consolidated Findings",
+      "kind": "plan",
+      "createdAt": "2026-12-10T11:59:22.378Z",
+      "expiresAt": "2027-01-09T11:59:22.378Z"
     }
   ]
 }
