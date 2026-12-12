@@ -13,7 +13,6 @@ planloft plan/doc deploys
 | [CopilotVoice product guide](https://hatims-planloft.vercel.app/copilotvoice-product-guide/) | github.com/unify-apps/www | plan | 2026-12-20 |
 | [ECG Graph Rethink](https://hatims-planloft.vercel.app/ecg-graph-rethink/) | github.com/unify-apps/www | plan | 2026-12-26 |
 | [ECG hill climb ledger](https://hatims-planloft.vercel.app/ecg-hill-climb/) | github.com/unify-apps/www | plan | 2026-12-27 |
-| [Genesys IT call prep](https://hatims-planloft.vercel.app/genesys-it-call-prep/) | github.com/unify-apps/www | plan | 2026-12-12 |
 | [How AI Solutions Builder enforces spec-driven development](https://hatims-planloft.vercel.app/ai-solutions-spec-driven-development/) | github.com/unify-apps/www | plan | 2026-12-23 |
 | [How Copilot client tools work](https://hatims-planloft.vercel.app/copilot-client-tools-architecture/) | github.com/unify-apps/www | plan | 2026-12-28 |
 | [Salesforce C360 embedding plan](https://hatims-planloft.vercel.app/salesforce-c360-collaborative/) | github.com/unify-apps/www | plan | 2026-12-24 |
