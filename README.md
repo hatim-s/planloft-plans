@@ -20,6 +20,5 @@ planloft plan/doc deploys
 | [What can you hand to AI Factory?](https://hatims-planloft.vercel.app/factory-work-quality-november/) | github.com/unify-apps/www | plan | 2026-12-28 |
 | [Workflow Agent benchmark: sandbox vs legacy](https://hatims-planloft.vercel.app/orbit-workflow-sandbox-benchmark/) | github.com/unify-apps/www | plan | 2026-12-25 |
 | [Workflow Agent delivery in AI Factory](https://hatims-planloft.vercel.app/workflow-agent-factory-adoption-2026-11-23/) | github.com/unify-apps/www | plan | 2026-12-24 |
-| [uac v2: the compiler](https://hatims-planloft.vercel.app/uac-v2-compiler/) | github.com/unify-apps/www | report | 2026-12-17 |
 | [Solution latency: trace e\_6aba558c29ecab2b07100705](https://hatims-planloft.vercel.app/solution-latency-e-6aba558c5/) | path-71ea78 | report | 2026-12-27 |
 <!-- planloft:active-plans:end -->
